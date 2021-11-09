@@ -1,1 +1,1 @@
-Welcome to the FreshmanCommunity wiki!
+매주 화요일 10시에 미래관에서 정기적으로 회의합시다
